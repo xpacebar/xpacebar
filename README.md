@@ -51,7 +51,7 @@ Docker · Kubernetes · Kustomize · Linux · CI/CD · Git · REST APIs · Webho
 
 Many of my production and client projects are private, so their source code is not publicly available.
 
-### Hermes
+### Hermes X
 
 **AI Sales Automation & Multi-Agent Platform**
 
